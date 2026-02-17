@@ -183,7 +183,7 @@ def create_report():
     pdf.cell(0, 10, 'Project Repo:', 0, 1, 'C')
     pdf.set_font('Arial', 'U', 12)
     pdf.set_text_color(0, 0, 255)
-    pdf.cell(0, 10, 'https://github.com/Mugunthan-127/Time_Series_NLP_Stock_Modeling', 0, 1, 'C')
+    pdf.cell(0, 10, 'https://github.com/Mugunthan-127/Stock_Price_Prediction-NLP-TIME_SERIES', 0, 1, 'C', link='https://github.com/Mugunthan-127/Stock_Price_Prediction-NLP-TIME_SERIES')
     
     pdf.add_page()
     
